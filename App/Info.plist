@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Потрібен доступ до надширококутної камери 0.5x для запису відео 60 FPS.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Потрібен доступ до мікрофона для запису звуку у відео.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Потрібен доступ для збереження записаного відео у фотоплівку.</string>
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+    <key>UILaunchScreen</key>
+    <dict/>
+</dict>
+</plist>

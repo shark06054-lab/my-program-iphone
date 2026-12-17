@@ -1,0 +1,32 @@
+name: StealthCam
+options:
+  bundleIdPrefix: com.stealthcam
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  StealthCam:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared
+    info:
+      path: App/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stealthcam.app
+        SWIFT_VERSION: "5.9"
+    dependencies:
+      - target: StealthCamWidget
+  StealthCamWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widget
+      - Shared
+    info:
+      path: Widget/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stealthcam.app.widget
+        SWIFT_VERSION: "5.9"
